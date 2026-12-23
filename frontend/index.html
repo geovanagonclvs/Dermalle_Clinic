@@ -5,6 +5,17 @@
 <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0">-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" >
     <title>Clínica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?
+    family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&
+    family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&
+    family=Montserrat:ital,wght@0,100..900;1,100..900&
+    family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+   
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,41 +24,73 @@
 
         <!-- Imagem da logo -->  
         <img id ="logo" src="assets/logo.png">
+
+        <!-- <div id="contatos">
+            <img id="zap" src="assets/whatsapp.png" height="40px">
+            <img id="instagram" src="assets/instagram.png" height="40px">
+        </div> -->
         
         
         <!-- Barra de navegação -->   
         <nav id="indice">
             <ul id="lista">
                 <!-- A Hasthag (#) indica que esse link está NESSA página. -->  
-                <li class="elementos"><a href="#inicio">ÍNICIO</a></li>
+                <li class="elementos"><a href="#inicio">INÍCIO</a></li>            
                 <li class="elementos"><a href="#especialidades">ESPECIALIDADES</a></li>
                 <li class="elementos"><a href="#contato">CONTATO</a></li>
             </ul>
         </nav>
 
+        <div id="contatos">
+            <img class="redes" id="zap" src="assets/whatsapp.png" height="40px">
+            <img class="redes" id="instagram" src="assets/instagram.png" height="40px">
+        </div>
+
         
     </header>
 
     <section id="apresentacao">
-        <p>Bem-vindo(a) a <p>DERMALLE CLINIC</p> </p>
-        <h1> Aqui, nós prezamos pela sua saúde e bem-estar</h1>
+        <div id="container-bem-vindo">
+            <p id="bem-vindo">Bem-vindo(a) a <span class="dermalle">DERMALLE CLINIC</span> </p>
 
-        <img id="eliane" src="assets/eliane.png" width="200px">
-
-        <div>
-            <div>"</div>
-            <p>Prazer, sou a Eliane Souza, Biomédica Esteta, e há mais de 8 anos atuo na área da estética 
-            com um olhar que vai muito além da aparência. Minha atuação é pautada em ciência, ética e individualidade. 
-            Cada tratamento é pensado de forma personalizada, respeitando a história, os desejos e as necessidades de quem confia no meu trabalho. 
-
-            <div>"</div>
-
-</p>
+        <h1 id="titulo-um"> Aqui, nós prezamos pela sua saúde e bem-estar</h1>
         </div>
+        <div id="imagem-e-texto">
+
+
+            <img id="eliane" src="assets/eliane.png" width="200px">
+            
+                
+            <div id="paragrafos">
+
+                <img id="aspas-inicial" src="assets/aspasIniciais.svg">
+
+                <div id="container-dois-paragrafos">
+
+                    <p>
+                        Prazer, sou a Eliane Souza, Biomédica Esteta, e há mais de 8 anos atuo na área da estética 
+                        com um olhar que vai muito além da aparência.
+                    </p>
+                    
+                    <p>
+                        Minha atuação é pautada em ciência, ética e individualidade.
+                        Cada tratamento é pensado de forma personalizada,
+                        respeitando a história, os desejos e as necessidades de quem confia no meu trabalho. 
+                    </p>
+                    
+                </div>
+                <img id="aspas-final" src="assets/aspasFinais.svg">
+                
+            </div>
+                
+
+                    
+        </div>
+
     </section>
 
-    <a>
-        <img id="whatsApp" src="assets/whatsApp.png">
+    <a href="https://api.whatsapp.com">
+        <img id="whatsApp" src="assets/zap.png" height="65px">
     </a>
     
 </body>
